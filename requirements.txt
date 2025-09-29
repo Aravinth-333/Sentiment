@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+joblib
+deep-translator
+scikit-learn
+xgboost
